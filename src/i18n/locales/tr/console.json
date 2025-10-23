@@ -1,0 +1,152 @@
+{
+  "loaded": "🚀 App Store Connect Localization Extension: Content script yüklendi",
+  "debugHelpers": "💡 Debug yardımcıları yüklendi. Şunu çalıştırabilirsiniz:",
+  "resumingProcess": "📊 Devam eden işlem bulundu, yükleniyor...",
+  "progressUpdate": "📊 Progress update alındı:",
+  "storageChanged": "🔄 Storage değişti, UI güncelleniyor:",
+  "checkingContentScript": "Content script hazır mı kontrol ediliyor...",
+  "contentScriptReady": "✅ Content script hazır!",
+  "stopRequested": "⏸️  Kullanıcı durdurma talep etti",
+  "stopFlagSet": "✅ shouldStop flag storage'a yazıldı",
+  "directStopSent": "✅ Direkt stop mesajı content script'e gönderildi",
+  "directStopFailed": "⚠️ Direkt mesaj gönderilemedi, storage flag kullanılacak",
+
+  "searching": {
+    "addLocationButton": "🔍 Add Location butonu aranıyor...",
+    "addMoreButton": "🔍 Add More (+) butonu aranıyor...",
+    "saveButton": "💾 Kaydediliyor...",
+    "modalButtons": "🧪 Modal içindeki butonlar yazdırılıyor...",
+    "tryingAddMore": "ℹ️ 'Add Localization' bulunamadı, '+' icon butonu deneniyor..."
+  },
+
+  "modal": {
+    "opening": "🔓 Modal açılıyor: {{language}} ({{type}})",
+    "opened": "✅ Modal açıldı",
+    "notOpened": "❌ Modal açılmadı!",
+    "closing": "Modal kapanıyor...",
+    "closed": "✅ Kaydedildi ve modal kapandı",
+    "notClosed": "❌ Modal kapanmadı! Form kaydedilmemiş olabilir."
+  },
+
+  "form": {
+    "filling": "📝 Form dolduruluyor: {{language}}",
+    "originalCode": "ℹ️ Orijinal dil kodu: {{code}}",
+    "appStoreCode": "ℹ️ App Store dil kodu: {{code}}",
+    "displayNameEntered": "✓ Başlık girildi: {{value}}",
+    "descriptionEntered": "✓ Açıklama girildi",
+    "formFilled": "✅ Form dolduruldu",
+    "languageSelected": "✅ Dil DOĞRU seçildi: {{language}}",
+    "wrongLanguage": "❌ YANLIŞ dil seçildi!",
+    "currentValue": "📌 Şu anki seçili değer (değiştirmeden önce): '{{value}}'",
+    "afterChangeValue": "📌 Değiştirme sonrası seçili değer: '{{value}}'",
+    "selectedText": "📌 Seçili option text: '{{text}}'"
+  },
+
+  "processing": {
+    "total": "🚀 Toplam {{count}} dil doldurulacak",
+    "userStopped": "⏸️  İşlem kullanıcı tarafından durduruldu ({{completed}}/{{total}} tamamlandı)",
+    "current": "📍 {{current}}/{{total}}: {{language}}",
+    "separator": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
+    "currentCount": "ℹ️ Mevcut dil sayısı: {{count}}",
+    "redetecting": "🔄 Mevcut diller yeniden tespit ediliyor...",
+    "updated": "✅ Güncel dil sayısı: {{count}}",
+    "waiting": "⏸️  {{ms}}ms bekleniyor...",
+    "waitingRender": "⏳ {{ms}}ms bekleniyor (sayfa render için)...",
+    "complete": "✅ İşlem tamamlandı!",
+    "successful": "Başarılı: {{count}}",
+    "failed": "Başarısız: {{count}}",
+    "totalTime": "Toplam Süre: {{time}}s",
+    "stateCleared": "🧹 Process state storage'dan temizlendi"
+  },
+
+  "retry": {
+    "attempt": "🔄 Deneme {{current}}/{{max}}: {{language}}",
+    "error": "❌ Hata (Deneme {{current}}/{{max}}):",
+    "retrying": "⏳ {{ms}}ms sonra tekrar deneniyor...",
+    "maxReached": "Maksimum deneme sayısına ulaşıldı"
+  },
+
+  "buttons": {
+    "totalFound": "📊 Toplam {{count}} buton bulundu",
+    "strategy1": "1️⃣ Strateji: Metin içeriği kontrolü",
+    "strategy2": "2️⃣ Strateji: Aria-label kontrolü",
+    "strategy3": "3️⃣ Strateji: Class kombinasyonu",
+    "strategy4": "4️⃣ Strateji: DOM konumu (#appstore > main içinde)",
+    "strategy5": "5️⃣ Strateji: data-* attribute kontrolü",
+    "samelogicFound": "📌 'samelogic-selected' class'ı olan butonlar: {{count}}",
+    "inMainFound": "📌 main element içinde {{count}} buton bulundu",
+    "found": "✅ Buton bulundu (metin: '{{text}}')",
+    "foundAriaLabel": "✅ Buton bulundu (aria-label: '{{label}}')",
+    "clicking": "🖱️ Butona tıklanıyor...",
+    "waitingEnable": "⏳ Buton disabled, enable olması bekleniyor...",
+    "stillDisabled": "Button hala disabled - timeout",
+    "eventsDispatched": "✅ Tıklama event'leri dispatch edildi"
+  },
+
+  "errors": {
+    "buttonNotFound": "❌ {{button}} butonu bulunamadı!",
+    "modalNotFound": "❌ Modal bulunamadı",
+    "modalContainerNotFound": "🔍 Modal container bulunamadı",
+    "fieldNotFound": "{{field}} alanı bulunamadı",
+    "saveButtonNotFound": "❌ Save butonu bulunamadı!",
+    "editButtonNotFound": "{{language}} dili için düzenleme butonu bulunamadı",
+    "languageNotDetected": "⚠️ Butonlar bulundu ama dil kodu çıkarılamadı - placeholder ekleniyor",
+    "missingFields": "❌ FILL_LOCALIZATIONS için gerekli alanlar eksik",
+    "fatalError": "❌ Fatal error:",
+    "progressUpdateFailed": "⚠️ Popup'a progress update gönderilemedi (popup kapalı olabilir):",
+    "addLocationNotFound": "Add Localization butonu bulunamadı (ilk dil için).",
+    "neitherButtonFound": "Ne 'Add Localization' ne de '+' butonu bulunamadı ({{count}} dil var).",
+    "possibleReasons": "Olası nedenler:\\n1. Sayfa henüz tam yüklenmemiş olabilir\\n2. Buton farklı bir dilde görüntüleniyor olabilir\\n3. App Store Connect arayüzü değişmiş olabilir\\n\\nKonsol loglarını kontrol edin, butonların listesi yazdırılmıştır.",
+    "saveButtonReasons": "Kaydet butonu bulunamadı.\\n\\nOlası nedenler:\\n1. Modal henüz tam yüklenmemiş olabilir\\n2. Buton farklı bir dilde görüntüleniyor olabilir\\n3. App Store Connect arayüzü değişmiş olabilir\\n\\nConsole loglarını kontrol edin, tüm modal butonlarının listesi yazdırılmıştır.",
+    "modalNotClosed": "Modal kapanmadı - kayıt başarısız olabilir",
+    "modalCloseReasons": "1. Tıklama event'i React handler'ını tetiklemedi\\n2. Form validation hatası var (required field boş olabilir)\\n3. Yanlış buton tıklandı\\n4. Network hatası / API request başarısız oldu"
+  },
+
+  "localization": {
+    "detecting": "🔍 Mevcut lokalizasyonlar tespit ediliyor...",
+    "selector1": "📌 Selector 1 ({{selector}}): {{count}} buton",
+    "selector2": "📌 Selector 2: Dil satırları aranıyor...",
+    "selector3": "📌 Selector 3: Dil badge/icon'ları aranıyor...",
+    "rowsFound": "ℹ️ Kontrol edilecek {{count}} satır bulundu",
+    "badgesFound": "ℹ️ {{count}} badge/icon bulundu",
+    "foundDataLocale": "✓ Dil bulundu (data-locale): {{locale}}",
+    "foundAriaLabel": "✓ Dil bulundu (aria-label): {{locale}}",
+    "foundExactText": "✓ Dil bulundu (exact text match): {{key}}",
+    "foundBadge": "✓ Dil bulundu (badge): {{locale}}",
+    "detected": "📋 Tespit edilen lokalizasyonlar:",
+    "detectedEmpty": "📋 Tespit edilen lokalizasyonlar: (boş)",
+    "stats": "ℹ️ Buton sayısı: {{buttons}}, Tespit edilen dil sayısı: {{languages}}"
+  },
+
+  "select": {
+    "notFound": "Dil seçim alanı bulunamadı",
+    "optionsInSelect": "🔍 Select içinde {{count}} option mevcut:",
+    "moreOptions": "... ve {{count}} option daha",
+    "targetFound": "✅ Hedef option bulundu: value='{{value}}' text='{{text}}'",
+    "targetNotFound": "⚠️ Hedef option BULUNAMADI: '{{target}}'",
+    "searchingSimilar": "💡 Benzer option'lar aranıyor...",
+    "similarFound": "📌 Benzer {{count}} option bulundu:"
+  },
+
+  "debug": {
+    "printingButtons": "💡 Debug için tüm butonları yazdırıyorum:",
+    "printingModalButtons": "💡 Modal içindeki butonları yazdırıyorum:",
+    "reprintingModalButtons": "💡 Modal içindeki butonları tekrar yazdırıyorum:",
+    "debugInfo": "💡 Debug bilgisi:",
+    "sectionFound": "✓ Localization section bulundu: {{selector}}",
+    "sectionNotFound": "❌ Section bulunamadı: {{selector}}",
+    "containerFound": "✓ kIWKuN container bulundu: {{selector}}",
+    "containerNotFound": "❌ Container bulunamadı: {{selector}}",
+    "wrapperNotFound": "❌ dpUYCw wrapper bulunamadı",
+    "allButtonsOnPage": "🔍 Debug: Sayfadaki tüm butonlar: {{count}}",
+    "modalButtons": "🔍 Modal içindeki butonlar: {{count}}"
+  },
+
+  "messages": {
+    "received": "📨 Mesaj alındı:",
+    "pingResponse": "✅ PING'e yanıt veriliyor - content script hazır!",
+    "stopSignal": "⏸️  STOP sinyali alındı - storage flag güncelleniyor",
+    "storageUpdated": "✅ Storage shouldStop = true ile güncellendi",
+    "fillMessage": "🎯 Fill localizations mesajı alındı:"
+  }
+}

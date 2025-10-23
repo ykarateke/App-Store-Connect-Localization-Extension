@@ -1,0 +1,199 @@
+{
+  "localizations": [
+    {
+      "language": "ar",
+      "displayName": "سنوتي بريميوم - أسبوعي",
+      "description": "خطة أسبوعية مع وصول كامل لرعاية الحيوانات بريميوم."
+    },
+    {
+      "language": "ca",
+      "displayName": "Snouty Premium - Setmanal",
+      "description": "Pla setmanal amb accés total a la cura Premium mascotes"
+    },
+    {
+      "language": "zh-CN",
+      "displayName": "Snouty Premium - 每周",
+      "description": "每周计划，享有完整的高级宠物护理权限。"
+    },
+    {
+      "language": "zh-TW",
+      "displayName": "Snouty Premium - 每週",
+      "description": "每週方案，享有完整的高級寵物照護權限。"
+    },
+    {
+      "language": "hr",
+      "displayName": "Snouty Premium - Tjedni",
+      "description": "Tjedni plan s punim pristupom Premium skrbi za ljubimce"
+    },
+    {
+      "language": "cs",
+      "displayName": "Snouty Premium - Týdenní",
+      "description": "Týdenní plán s plným přístupem k prémiové péči o zvěř."
+    },
+    {
+      "language": "da",
+      "displayName": "Snouty Premium - Ugentlig",
+      "description": "Ugentlig plan med fuld adgang til Premium kæledyrspleje"
+    },
+    {
+      "language": "nl",
+      "displayName": "Snouty Premium - Wekelijks",
+      "description": "Wekelijks plan met volle toegang tot Premium dierenzorg"
+    },
+    {
+      "language": "en-AU",
+      "displayName": "Snouty Premium - Weekly",
+      "description": "Weekly plan with full access to Premium pet care."
+    },
+    {
+      "language": "en-CA",
+      "displayName": "Snouty Premium - Weekly",
+      "description": "Weekly plan with full access to Premium pet care."
+    },
+    {
+      "language": "en-GB",
+      "displayName": "Snouty Premium - Weekly",
+      "description": "Weekly plan with full access to Premium pet care."
+    },
+    {
+      "language": "en-US",
+      "displayName": "Snouty Premium - Weekly",
+      "description": "Weekly plan with full Premium pet care access."
+    },
+    {
+      "language": "fi",
+      "displayName": "Snouty Premium - Viikoittain",
+      "description": "Viikkosuunnitelma Premium-hoitoon täydellä pääsyllä."
+    },
+    {
+      "language": "fr",
+      "displayName": "Snouty Premium - Hebdomadaire",
+      "description": "Forfait hebdomadaire avec accès total aux soins Premium"
+    },
+    {
+      "language": "fr-CA",
+      "displayName": "Snouty Premium - Hebdomadaire",
+      "description": "Forfait hebdomadaire avec accès total aux soins Premium"
+    },
+    {
+      "language": "de",
+      "displayName": "Snouty Premium - Wöchentlich",
+      "description": "Wöchentlicher Plan mit vollem Zugang zur Premiumpflege."
+    },
+    {
+      "language": "el",
+      "displayName": "Snouty Premium - Εβδομαδιαίο",
+      "description": "Εβδομαδιαίο πλάνο με πλήρη πρόσβαση σε Premium φροντίδα"
+    },
+    {
+      "language": "he",
+      "displayName": "Snouty Premium - שבועי",
+      "description": "תוכנית שבועית עם גישה מלאה לטיפול פרימיום בחיות מחמד."
+    },
+    {
+      "language": "hi",
+      "displayName": "Snouty Premium - साप्ताहिक",
+      "description": "साप्ताहिक योजना प्रीमियम देखभाल पूर्ण पहुँच के साथ।"
+    },
+    {
+      "language": "hu",
+      "displayName": "Snouty Premium - Heti",
+      "description": "Heti csomag teljes hozzáféréssel a Premium gondozáshoz."
+    },
+    {
+      "language": "id",
+      "displayName": "Snouty Premium - Mingguan",
+      "description": "Paket mingguan dengan akses penuh ke perawatan Premium."
+    },
+    {
+      "language": "it",
+      "displayName": "Snouty Premium - Settimanale",
+      "description": "Piano settimanale con accesso totale alla cura Premium."
+    },
+    {
+      "language": "ja",
+      "displayName": "Snouty Premium - 週間",
+      "description": "週間プランでプレミアムペットケアに完全アクセス。"
+    },
+    {
+      "language": "ko",
+      "displayName": "Snouty Premium - 주간",
+      "description": "주간 플랜으로 프리미엄 반려동물 케어를 완전히 이용하세요."
+    },
+    {
+      "language": "ms",
+      "displayName": "Snouty Premium - Mingguan",
+      "description": "Pelan mingguan dengan akses penuh Premium."
+    },
+    {
+      "language": "no",
+      "displayName": "Snouty Premium - Ukentlig",
+      "description": "Ukentlig plan med full tilgang til Premium dyrepleie."
+    },
+    {
+      "language": "pl",
+      "displayName": "Snouty Premium - Tygodniowy",
+      "description": "Plan tygodniowy z pełnym dostępem do Premium opieki."
+    },
+    {
+      "language": "pt-BR",
+      "displayName": "Snouty Premium - Semanal",
+      "description": "Plano semanal com acesso completo ao cuidado Premium."
+    },
+    {
+      "language": "pt-PT",
+      "displayName": "Snouty Premium - Semanal",
+      "description": "Plano semanal com acesso completo aos cuidados Premium."
+    },
+    {
+      "language": "ro",
+      "displayName": "Snouty Premium - Săptămânal",
+      "description": "Plan săptămânal cu acces complet la îngrijirea Premium."
+    },
+    {
+      "language": "ru",
+      "displayName": "Snouty Premium - Еженедельно",
+      "description": "Еженедельный план с полным доступом к Premium-уходу."
+    },
+    {
+      "language": "sk",
+      "displayName": "Snouty Premium - Týždenný",
+      "description": "Týždenný plán s plným prístupom k prémiovej starost."
+    },
+    {
+      "language": "es-MX",
+      "displayName": "Snouty Premium - Semanal",
+      "description": "Plan semanal con acceso completo al cuidado Premium."
+    },
+    {
+      "language": "es-ES",
+      "displayName": "Snouty Premium - Semanal",
+      "description": "Plan semanal con acceso completo al cuidado Premium."
+    },
+    {
+      "language": "sv-SE",
+      "displayName": "Localization Swedish",
+      "description": "Veckoplan med full tillgång till Premium djurvård."
+    },
+    {
+      "language": "th-TH",
+      "displayName": "Snouty Premium - รายสัปดาห์",
+      "description": "แผนรายสัปดาห์พร้อมสิทธิ์การดูแลพรีเมียม"
+    },
+    {
+      "language": "tr-TR",
+      "displayName": "Snouty Premium - Haftalık",
+      "description": "Haftalık plan ile tam Premium hayvan bakımına erişim."
+    },
+    {
+      "language": "uk-UA",
+      "displayName": "Snouty Premium - Щотижневий",
+      "description": "Щотижневий план з повним доступом до Premium-догляду."
+    },
+    {
+      "language": "vi-VN",
+      "displayName": "Snouty Premium - Hàng tuần",
+      "description": "Gói hàng tuần với quyền truy cập Premium."
+    }
+  ]
+}

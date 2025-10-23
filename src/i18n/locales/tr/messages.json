@@ -1,0 +1,23 @@
+{
+  "success": {
+    "fileUploaded": "{{count}} dil başarıyla yüklendi!",
+    "dataCleared": "Tüm veriler temizlendi",
+    "allFilled": "Tüm diller başarıyla dolduruldu! ({{count}}/{{total}})",
+    "partialFilled": "{{success}} dil başarıyla dolduruldu, {{failed}} dil başarısız oldu."
+  },
+  "error": {
+    "fileUpload": "Dosya yüklenirken hata oluştu",
+    "dataClear": "Veriler temizlenirken hata oluştu",
+    "unknown": "Bilinmeyen bir hata oluştu",
+    "noActiveTab": "Aktif sekme bulunamadı",
+    "notOnAppStoreConnect": "Lütfen App Store Connect subscription sayfasında olduğunuzdan emin olun",
+    "contentScriptNotReady": "Content script hazır değil.\\n\\n✅ Çözüm:\\n1. Bu sayfayı yenileyin (F5 veya Cmd+R)\\n2. Tekrar deneyin\\n\\nSorun devam ederse:\\n• Eklentiyi chrome://extensions/ adresinden yeniden yükleyin\\n• App Store Connect sekmesini kapatıp yeniden açın",
+    "noLanguagesFilled": "Hiçbir dil doldurulamadı. Detayları aşağıda görebilirsiniz."
+  },
+  "alerts": {
+    "processingStarted": "İşlem Başlatılıyor",
+    "processingMessage": "Lokalizasyonlar dolduruluyor... Lütfen bekleyin.",
+    "error": "Hata",
+    "success": "Başarılı"
+  }
+}

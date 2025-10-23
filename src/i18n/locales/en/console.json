@@ -1,0 +1,152 @@
+{
+  "loaded": "🚀 App Store Connect Localization Extension: Content script loaded",
+  "debugHelpers": "💡 Debug helpers loaded. You can run:",
+  "resumingProcess": "📊 Resuming process...",
+  "progressUpdate": "📊 Progress update received:",
+  "storageChanged": "🔄 Storage changed, updating UI:",
+  "checkingContentScript": "Checking if content script is ready...",
+  "contentScriptReady": "✅ Content script is ready!",
+  "stopRequested": "⏸️ User requested stop",
+  "stopFlagSet": "✅ shouldStop flag set in storage",
+  "directStopSent": "✅ Direct stop message sent to content script",
+  "directStopFailed": "⚠️ Could not send direct message, will use storage flag",
+
+  "searching": {
+    "addLocationButton": "🔍 Searching for Add Location button...",
+    "addMoreButton": "🔍 Searching for Add More (+) button...",
+    "saveButton": "💾 Saving...",
+    "modalButtons": "🧪 Printing modal buttons...",
+    "tryingAddMore": "ℹ️ 'Add Localization' not found, trying '+' icon button..."
+  },
+
+  "modal": {
+    "opening": "🔓 Opening modal: {{language}} ({{type}})",
+    "opened": "✅ Modal opened",
+    "notOpened": "❌ Modal did not open!",
+    "closing": "Modal closing...",
+    "closed": "✅ Saved and modal closed",
+    "notClosed": "❌ Modal did not close! Form might not be saved."
+  },
+
+  "form": {
+    "filling": "📝 Filling form: {{language}}",
+    "originalCode": "ℹ️ Original language code: {{code}}",
+    "appStoreCode": "ℹ️ App Store language code: {{code}}",
+    "displayNameEntered": "✓ Display name entered: {{value}}",
+    "descriptionEntered": "✓ Description entered",
+    "formFilled": "✅ Form filled",
+    "languageSelected": "✅ Language correctly selected: {{language}}",
+    "wrongLanguage": "❌ WRONG language selected!",
+    "currentValue": "📌 Current selected value (before change): '{{value}}'",
+    "afterChangeValue": "📌 After change selected value: '{{value}}'",
+    "selectedText": "📌 Selected option text: '{{text}}'"
+  },
+
+  "processing": {
+    "total": "🚀 Total {{count}} languages to fill",
+    "userStopped": "⏸️ Process stopped by user ({{completed}}/{{total}} completed)",
+    "current": "📍 {{current}}/{{total}}: {{language}}",
+    "separator": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
+    "currentCount": "ℹ️ Current language count: {{count}}",
+    "redetecting": "🔄 Re-detecting existing languages...",
+    "updated": "✅ Updated language count: {{count}}",
+    "waiting": "⏸️ Waiting {{ms}}ms...",
+    "waitingRender": "⏳ Waiting {{ms}}ms (for page render)...",
+    "complete": "✅ Processing complete!",
+    "successful": "Successful: {{count}}",
+    "failed": "Failed: {{count}}",
+    "totalTime": "Total Time: {{time}}s",
+    "stateCleared": "🧹 Process state cleared from storage"
+  },
+
+  "retry": {
+    "attempt": "🔄 Attempt {{current}}/{{max}}: {{language}}",
+    "error": "❌ Error (Attempt {{current}}/{{max}}):",
+    "retrying": "⏳ Retrying after {{ms}}ms...",
+    "maxReached": "Maximum retry attempts reached"
+  },
+
+  "buttons": {
+    "totalFound": "📊 Total {{count}} buttons found",
+    "strategy1": "1️⃣ Strategy: Text content check",
+    "strategy2": "2️⃣ Strategy: Aria-label check",
+    "strategy3": "3️⃣ Strategy: Class combination",
+    "strategy4": "4️⃣ Strategy: DOM position (#appstore > main)",
+    "strategy5": "5️⃣ Strategy: data-* attribute check",
+    "samelogicFound": "📌 Buttons with 'samelogic-selected' class: {{count}}",
+    "inMainFound": "📌 {{count}} buttons found in main element",
+    "found": "✅ Button found (text: '{{text}}')",
+    "foundAriaLabel": "✅ Button found (aria-label: '{{label}}')",
+    "clicking": "🖱️ Clicking button...",
+    "waitingEnable": "⏳ Button disabled, waiting to enable...",
+    "stillDisabled": "Button still disabled - timeout",
+    "eventsDispatched": "✅ Click events dispatched"
+  },
+
+  "errors": {
+    "buttonNotFound": "❌ {{button}} button not found!",
+    "modalNotFound": "❌ Modal not found",
+    "modalContainerNotFound": "🔍 Modal container not found",
+    "fieldNotFound": "{{field}} field not found",
+    "saveButtonNotFound": "❌ Save button not found!",
+    "editButtonNotFound": "{{language}} language edit button not found",
+    "languageNotDetected": "⚠️ Buttons found but could not extract language codes - adding placeholder",
+    "missingFields": "❌ Missing required fields for FILL_LOCALIZATIONS",
+    "fatalError": "❌ Fatal error:",
+    "progressUpdateFailed": "⚠️ Could not send progress update to popup (popup might be closed):",
+    "addLocationNotFound": "Add Localization button not found (for first language).",
+    "neitherButtonFound": "Neither 'Add Localization' nor '+' button found ({{count}} languages exist).",
+    "possibleReasons": "Possible reasons:\\n1. Page might not be fully loaded\\n2. Button might be displayed in a different language\\n3. App Store Connect UI might have changed\\n\\nCheck console logs, button list has been printed.",
+    "saveButtonReasons": "Save button not found.\\n\\nPossible reasons:\\n1. Modal might not be fully loaded\\n2. Button might be displayed in a different language\\n3. App Store Connect UI might have changed\\n\\nCheck console logs, all modal buttons have been printed.",
+    "modalNotClosed": "Modal did not close - save might have failed",
+    "modalCloseReasons": "1. Click event did not trigger React handler\\n2. Form validation error (required field might be empty)\\n3. Wrong button was clicked\\n4. Network error / API request failed"
+  },
+
+  "localization": {
+    "detecting": "🔍 Detecting existing localizations...",
+    "selector1": "📌 Selector 1 ({{selector}}): {{count}} buttons",
+    "selector2": "📌 Selector 2: Looking for language rows...",
+    "selector3": "📌 Selector 3: Looking for language badges/icons...",
+    "rowsFound": "ℹ️ {{count}} rows to check found",
+    "badgesFound": "ℹ️ {{count}} badges/icons found",
+    "foundDataLocale": "✓ Language found (data-locale): {{locale}}",
+    "foundAriaLabel": "✓ Language found (aria-label): {{locale}}",
+    "foundExactText": "✓ Language found (exact text match): {{key}}",
+    "foundBadge": "✓ Language found (badge): {{locale}}",
+    "detected": "📋 Detected localizations:",
+    "detectedEmpty": "📋 Detected localizations: (empty)",
+    "stats": "ℹ️ Button count: {{buttons}}, Detected language count: {{languages}}"
+  },
+
+  "select": {
+    "notFound": "Language selection field not found",
+    "optionsInSelect": "🔍 {{count}} options in select:",
+    "moreOptions": "... and {{count}} more options",
+    "targetFound": "✅ Target option found: value='{{value}}' text='{{text}}'",
+    "targetNotFound": "⚠️ Target option NOT FOUND: '{{target}}'",
+    "searchingSimilar": "💡 Searching for similar options...",
+    "similarFound": "📌 {{count}} similar options found:"
+  },
+
+  "debug": {
+    "printingButtons": "💡 Printing all buttons for debug:",
+    "printingModalButtons": "💡 Printing modal buttons:",
+    "reprintingModalButtons": "💡 Reprinting modal buttons:",
+    "debugInfo": "💡 Debug info:",
+    "sectionFound": "✓ Localization section found: {{selector}}",
+    "sectionNotFound": "❌ Section not found: {{selector}}",
+    "containerFound": "✓ kIWKuN container found: {{selector}}",
+    "containerNotFound": "❌ Container not found: {{selector}}",
+    "wrapperNotFound": "❌ dpUYCw wrapper not found",
+    "allButtonsOnPage": "🔍 Debug: All buttons on page: {{count}}",
+    "modalButtons": "🔍 Modal buttons: {{count}}"
+  },
+
+  "messages": {
+    "received": "📨 Message received:",
+    "pingResponse": "✅ Responding to PING - content script is ready!",
+    "stopSignal": "⏸️ STOP signal received - updating storage flag",
+    "storageUpdated": "✅ Storage updated with shouldStop = true",
+    "fillMessage": "🎯 Fill localizations message received:"
+  }
+}

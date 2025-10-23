@@ -1,0 +1,67 @@
+{
+  "app": {
+    "title": "App Store Localization",
+    "subtitle": "Automate subscription localizations"
+  },
+  "buttons": {
+    "selectFile": "Select File",
+    "selectAll": "Select All",
+    "deselectAll": "Deselect All",
+    "clear": "Clear",
+    "fill": "Fill Selected ({{count}})",
+    "filling": "Filling...",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop",
+    "ok": "OK"
+  },
+  "fileUploader": {
+    "label": "Upload JSON or CSV file",
+    "instruction": "Drag and drop or click",
+    "loading": "Loading..."
+  },
+  "languageList": {
+    "title": "Loaded Languages ({{count}})"
+  },
+  "progress": {
+    "title": "Processing",
+    "pausedTitle": "Process Paused",
+    "currentLanguage": "📝 Filling {{language}}...",
+    "completed": "{{completed}}/{{total}} languages completed",
+    "elapsedTime": "Elapsed Time",
+    "estimatedRemaining": "Estimated Remaining",
+    "pauseHint": "💡 Process will pause after current language completes",
+    "stopHint": "💡 Process will stop after current language completes",
+    "pausedMessage": "Process is paused. Click 'Resume' to continue."
+  },
+  "results": {
+    "title": "Results",
+    "successful": "Successful",
+    "failed": "Failed",
+    "newAdded": "{{count}} newly added",
+    "updated": "{{count}} updated",
+    "new": "New",
+    "updatedStatus": "Updated",
+    "retryHint": "💡 You can retry failed languages",
+    "afterRetries": "after {{count}} attempts"
+  },
+  "validation": {
+    "title": "Character Limit Exceeded",
+    "message": "Character limit exceeded in {{count}} fields ({{languages}} languages). Please fix and re-upload.",
+    "fieldLabel": "{{field}}: {{current}}/{{max}} characters"
+  },
+  "fieldNames": {
+    "displayName": "Display Name",
+    "description": "Description"
+  },
+  "emptyState": {
+    "instruction": "Upload a file to get started",
+    "firstTimeTitle": "💡 Important: Using for the first time?",
+    "firstTimeStep1": "1. Refresh this page (F5)",
+    "firstTimeStep2": "2. Upload file and try"
+  },
+  "timeFormat": {
+    "seconds": "s",
+    "minutesSeconds": "m {{seconds}}s"
+  }
+}

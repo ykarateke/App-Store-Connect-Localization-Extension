@@ -1,0 +1,23 @@
+{
+  "success": {
+    "fileUploaded": "{{count}} languages loaded successfully!",
+    "dataCleared": "All data cleared",
+    "allFilled": "All languages filled successfully! ({{count}}/{{total}})",
+    "partialFilled": "{{success}} languages filled successfully, {{failed}} failed."
+  },
+  "error": {
+    "fileUpload": "Error uploading file",
+    "dataClear": "Error clearing data",
+    "unknown": "An unknown error occurred",
+    "noActiveTab": "No active tab found",
+    "notOnAppStoreConnect": "Please make sure you are on the App Store Connect subscription page",
+    "contentScriptNotReady": "Content script not ready.\\n\\n✅ Solution:\\n1. Refresh this page (F5 or Cmd+R)\\n2. Try again\\n\\nIf problem persists:\\n• Reload extension from chrome://extensions/\\n• Close and reopen App Store Connect tab",
+    "noLanguagesFilled": "No languages were filled. See details below."
+  },
+  "alerts": {
+    "processingStarted": "Starting Process",
+    "processingMessage": "Filling localizations... Please wait.",
+    "error": "Error",
+    "success": "Success"
+  }
+}

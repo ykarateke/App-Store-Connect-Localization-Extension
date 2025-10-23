@@ -1,0 +1,67 @@
+{
+  "app": {
+    "title": "App Store Localization",
+    "subtitle": "Abonelik lokalizasyonlarını otomatik doldurun"
+  },
+  "buttons": {
+    "selectFile": "Dosya Seç",
+    "selectAll": "Tümünü Seç",
+    "deselectAll": "Tümünü Kaldır",
+    "clear": "Temizle",
+    "fill": "Seçilenleri Doldur ({{count}})",
+    "filling": "Dolduruluyor...",
+    "pause": "Duraklat",
+    "resume": "Devam Et",
+    "stop": "Durdur",
+    "ok": "Tamam"
+  },
+  "fileUploader": {
+    "label": "JSON veya CSV dosyası yükleyin",
+    "instruction": "Sürükle-bırak veya tıklayın",
+    "loading": "Yükleniyor..."
+  },
+  "languageList": {
+    "title": "Yüklenen Diller ({{count}})"
+  },
+  "progress": {
+    "title": "İşlem Devam Ediyor",
+    "pausedTitle": "İşlem Duraklatıldı",
+    "currentLanguage": "📝 {{language}} dolduruluyor...",
+    "completed": "{{completed}}/{{total}} dil tamamlandı",
+    "elapsedTime": "Geçen Süre",
+    "estimatedRemaining": "Tahmini Kalan",
+    "pauseHint": "💡 Mevcut dil tamamlandıktan sonra işlem duraklatılacak",
+    "stopHint": "💡 Mevcut dil tamamlandıktan sonra işlem sonlandırılacak",
+    "pausedMessage": "İşlem duraklatıldı. Devam etmek için 'Devam Et' butonuna basın."
+  },
+  "results": {
+    "title": "İşlem Sonuçları",
+    "successful": "Başarılı",
+    "failed": "Başarısız",
+    "newAdded": "{{count}} yeni eklendi",
+    "updated": "{{count}} güncellendi",
+    "new": "Yeni",
+    "updatedStatus": "Güncellendi",
+    "retryHint": "💡 Başarısız olan dilleri tekrar seçip deneyebilirsiniz",
+    "afterRetries": "{{count}} deneme sonrası"
+  },
+  "validation": {
+    "title": "Karakter Limiti Aşıldı",
+    "message": "{{count}} alanda karakter limiti aşıldı ({{languages}} dil). Lütfen düzeltin ve tekrar yükleyin.",
+    "fieldLabel": "{{field}}: {{current}}/{{max}} karakter"
+  },
+  "fieldNames": {
+    "displayName": "İsim",
+    "description": "Açıklama"
+  },
+  "emptyState": {
+    "instruction": "Başlamak için yukarıdan bir dosya yükleyin",
+    "firstTimeTitle": "💡 Önemli: Eklentiyi ilk kez kullanıyorsanız:",
+    "firstTimeStep1": "1. Bu sayfayı yenileyin (F5)",
+    "firstTimeStep2": "2. Dosya yükleyip deneyin"
+  },
+  "timeFormat": {
+    "seconds": "s",
+    "minutesSeconds": "m {{seconds}}s"
+  }
+}
